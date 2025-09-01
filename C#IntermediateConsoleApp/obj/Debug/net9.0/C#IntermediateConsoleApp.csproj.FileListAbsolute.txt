@@ -1,0 +1,14 @@
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\bin\Debug\net9.0\C#IntermediateConsoleApp.exe
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\bin\Debug\net9.0\C#IntermediateConsoleApp.deps.json
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\bin\Debug\net9.0\C#IntermediateConsoleApp.runtimeconfig.json
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\bin\Debug\net9.0\C#IntermediateConsoleApp.dll
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\bin\Debug\net9.0\C#IntermediateConsoleApp.pdb
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.AssemblyInfoInputs.cache
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.AssemblyInfo.cs
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.dll
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\refint\C#IntermediateConsoleApp.dll
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.pdb
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\C#IntermediateConsoleApp.genruntimeconfig.cache
+C:\Users\WVanDer\InPolyIntAbs\C#IntermediateConsoleApp\obj\Debug\net9.0\ref\C#IntermediateConsoleApp.dll
